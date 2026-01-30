@@ -1,0 +1,225 @@
+URL zbioru;Tytuł;Opis;Słowo kluczowe;Kategoria;Częstotliwość aktualizacji;Data udostępnienia zbioru;Data aktualizacji zbioru;Liczba wyświetleń zbioru;Liczba pobrań zbioru;Liczba danych;Warunki wykorzystywania;Licencja;źródło;Zbiór zawiera dane o wysokiej wartości;Zbiór zawiera dane o wysokiej wartości z wykazu KE;Zbiór zawiera dane dynamiczne;Zbiór zawiera dane badawcze;Lokalizacje zbiorów danych;Dokumenty uzupełniające zbioru (nazwa, język, url, rozmiar pliku);URL dostawcy;Rodzaj instytucji;Nazwa;Skrót;Id Instytucji;REGON;EPUAP;Adres do doręczeń elektronicznych;Strona internetowa;Data utworzenia dostawcy;Data aktualizacji dostawcy;Liczba zbiorów danych;Liczba zasobów dostawcy;Kod pocztowy;Miasto;Rodzaj ulicy;Ulica;Numer ulicy;Numer mieszkania;Email;Telefon;URL danych;Tytuł danych;Opis danych;Data udostępnienia danych;Dane na dzień;Poziom otwartości danych;Typ;Format pliku;Rozmiar pliku;Liczba wyświetleń danych;Liczba pobrań danych;Tabela;Mapa;Wykres;Zasób zawiera dane o wysokiej wartości;Zasób zawiera dane o wysokiej wartości z wykazu KE;Zasób zawiera dane dynamiczne;Zasób zawiera dane badawcze;Zawiera wykaz chronionych danych;Lokalizacje danych;URL pliku (do pobrania);znaki umowne;Dokumenty uzupełniające zasobu (nazwa, język, url, rozmiar pliku)
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/18248;Usługa przeglądania (WFS) danych Banku Danych o Lasach;"Usługa przeglądania (WFS) danych Banku Danych o Lasach: 
+
+
+	Nadleśnictwa
+	RDLP
+	RDLP Białystok wydzielenia
+	RDLP Gdańsk wydzielenia
+	RDLP Katowice wydzielenia
+	RDLP Kraków wydzielenia
+	RDLP Krosno wydzielenia
+	RDLP Lublin wydzielenia
+	RDLP Łódź wydzielenia
+	RDLP Olsztyn wydzielenia
+	RDLP Piła wydzielenia
+	RDLP Poznań wydzielenia
+	RDLP Radom wydzielenia
+	RDLP Szczecin wydzielenia
+	RDLP Szczecinek wydzielenia
+	RDLP Toruń wydzielenia
+	RDLP Warszawa wydzielenia
+	RDLP Wrocław wydzielenia
+	RDLP Zielona Góra wydzielenia
+
+
+Adres usługi WFS:
+
+https://wfs.bdl.lasy.gov.pl/geoserver/BDL/ows";2019-06-28T11:29:14.067975+00:00;2019-06-14;4;API;xml;;2457;15;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56301;Usługa przeglądania (WMS) danych Banku Danych o Lasach o zakazach wstępu do lasu;" 
+
+
+	RDLP
+	Nadleśnictwa
+	Okresowy zakaz wstępu do lasu
+
+
+ ";2024-04-12T09:56:16.250351+00:00;2024-04-12;0;Plik;;;228;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/14346;Aplikacja mobilna dla systemu Android;"Aplikacja mBDL (mobilny Bank Danych o Lasach) umożliwia bezpośredni dostęp do map lasów na telefonach i tabletach. Podstawową zawartością aplikacji są leśne mapy tematyczne BDL, takie jak: mapa podstawowa, drzewostanowa, form własności, siedlisk leśnych, zbiorowisk roślinnych oraz mapa łowiecka. Poza mapami branżowymi, użytkownik ma możliwość wyświetlenia predefiniowanych podkładów rastrowych, np. mapy topograficznej lub ortofotomapy lotniczej/satelitarnej, a także map z zewnętrznych serwisów WMS. Adresy najpopularniejszych serwisów, np. dane o charakterze katastralnym, ortofotomapa czy serwis GDOŚ, są zapisane w aplikacji na stałe, co ułatwia ich wykorzystanie. Inne, dowolne serwisy WMS można podłączyć wpisując konkretny adres URL, który jest następnie zapamiętywany w aplikacji.
+Po wcześniejszym pobraniu odpowiednich danych, aplikacja działa również w sytuacji braku łączności z siecią Internet. Mechanizm pobierania danych do pracy offline umożliwia korzystanie z map nadleśnictw oraz parków narodowychRazem z mapami, które zapisywane są w postaci rastrowej, dla lasów PGL LP pobierane są dane wektorowe z atrybutami opisowymi.
+Z poziomu aplikacji mBDL użytkownik ma dostęp w trybie online do pełnego opisu taksacyjnego dla lasów wszystkich form własności. Opis taki zawiera m.in. gatunki drzew i krzewów występujące w danym miejscu, ich szczegółowy opis, adres leśny, wskazania gospodarcze i wiele innych informacji. 
+Aplikacja wyposażona jest dodatkowo w szereg przydatnych w terenie funkcjonalności: zapis punktu z lokalizacji GPS lub ze wskazania na mapie, zapis trasy oraz prostą nawigację do wskazanego punktu. Zapisane punkty i trasy można wyeksportować w postaci pliku KML, wysłać w świat w dowolny sposób lub zaimportować na innym urządzeniu, na którym też jest zainstalowana aplikacja mBDL.
+W mBDL można wyszukać wydzielenia leśne na podstawie tzw. adresu leśnego. Narzędzie to działa podobnie jak wyszukiwanie w portalu internetowym. 
+W menu Pomoc dostępna jest również instrukcja opisująca podstawowe funkcjonalności, z którą warto się zapoznać na początku użytkowania aplikacji.";2018-12-06T08:49:12.280433+00:00;2018-12-06;3;Strona internetowa;html;;1293;0;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56311;Usługa przeglądania (WMTS) danych Banku Danych o Lasach o siedliskach leśnych;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Siedliska leśne
+";2024-04-12T10:09:55.242266+00:00;2024-04-12;4;API;xml;;331;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/25303;Aplikacja mobilna dla systemu iOS;"Aplikacja mBDL (mobilny Bank Danych o Lasach) umożliwia bezpośredni dostęp do map lasów na telefonach i tabletach. Podstawową zawartością aplikacji są leśne mapy tematyczne BDL, takie jak: mapa podstawowa, drzewostanowa, form własności, siedlisk leśnych, zbiorowisk roślinnych oraz mapa łowiecka. Poza mapami branżowymi, użytkownik ma możliwość wyświetlenia predefiniowanych podkładów rastrowych, np. mapy topograficznej lub ortofotomapy lotniczej/satelitarnej, a także map z zewnętrznych serwisów WMS. Adresy najpopularniejszych serwisów, np. dane o charakterze katastralnym, ortofotomapa czy serwis GDOŚ, są zapisane w aplikacji na stałe, co ułatwia ich wykorzystanie. Inne, dowolne serwisy WMS można podłączyć wpisując konkretny adres URL, który jest następnie zapamiętywany w aplikacji.
+Po wcześniejszym pobraniu odpowiednich danych, aplikacja działa również w sytuacji braku łączności z siecią Internet. Mechanizm pobierania danych do pracy offline umożliwia korzystanie z map nadleśnictw oraz parków narodowychRazem z mapami, które zapisywane są w postaci rastrowej, dla lasów PGL LP pobierane są dane wektorowe z atrybutami opisowymi.
+Z poziomu aplikacji mBDL użytkownik ma dostęp w trybie online do pełnego opisu taksacyjnego dla lasów wszystkich form własności. Opis taki zawiera m.in. gatunki drzew i krzewów występujące w danym miejscu, ich szczegółowy opis, adres leśny, wskazania gospodarcze i wiele innych informacji. 
+Aplikacja wyposażona jest dodatkowo w szereg przydatnych w terenie funkcjonalności: zapis punktu z lokalizacji GPS lub ze wskazania na mapie, zapis trasy oraz prostą nawigację do wskazanego punktu. Zapisane punkty i trasy można wyeksportować w postaci pliku KML, wysłać w świat w dowolny sposób lub zaimportować na innym urządzeniu, na którym też jest zainstalowana aplikacja mBDL.
+W mBDL można wyszukać wydzielenia leśne na podstawie tzw. adresu leśnego. Narzędzie to działa podobnie jak wyszukiwanie w portalu internetowym. 
+W menu Pomoc dostępna jest również instrukcja opisująca podstawowe funkcjonalności, z którą warto się zapoznać na początku użytkowania aplikacji.";2020-07-28T11:18:46.624320+00:00;2020-07-28;3;Strona internetowa;html;;1081;0;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/31848;Serwis WMS z danymi z mapy zagospodarowania turystycznego w Banku Danych o Lasach;"Udostępniono nowy serwis WMS z danymi z mapy zagospodarowania turystycznego:
+
+
+	Infrastruktura turystyczna
+	Program ""Zanocuj w lesie""
+	Szlaki turystyczne
+	Ścieżki dydaktyczne
+
+
+
+Adres usługi WMS:
+https://mapserver.bdl.lasy.gov.pl/ArcGIS/services/WMS_BDL_Mapa_turystyczna/MapServer/WMSServer
+
+Więcej informacji o dostępnych usługach OGC na stronie:
+https://www.bdl.lasy.gov.pl/portal/uslugi-mapowe-ogc";2021-08-13T07:47:46.548278+00:00;2021-08-13;3;API;html;;1496;0;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56315;Usługi OGC API Features;"Usługa GC API Features udostępniająca dane geometryczne i opisowe wydzieleń będących w zarządzie PGL LP
+
+
+	Leśnictwa
+	Nadleśnictwa
+	RDLP
+	RDLP Białystok wydzielenia
+	RDLP Gdańsk wydzielenia
+	RDLP Katowice wydzielenia
+	RDLP Kraków wydzielenia
+	RDLP Krosno wydzielenia
+	RDLP Lublin wydzielenia
+	RDLP Łódź wydzielenia
+	RDLP Olsztyn wydzielenia
+	RDLP Piła wydzielenia
+	RDLP Poznań wydzielenia
+	RDLP Radom wydzielenia
+	RDLP Szczecin wydzielenia
+	RDLP Szczecinek wydzielenia
+	RDLP Toruń wydzielenia
+	RDLP Warszawa wydzielenia
+	RDLP Wrocław wydzielenia
+	RDLP Zielona Góra wydzielenia
+";2024-04-12T10:14:24.647657+00:00;2024-04-12;3;API;json;;323;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56306;Usługa przeglądania (WMS) danych Banku Danych o Lasach o siedliskach leśnych;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Siedliska leśne
+";2024-04-12T10:03:09.979887+00:00;2024-04-12;0;Plik;;;376;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56310;Usługa przeglądania (WMTS) danych Banku Danych o Lasach a zbiorowiskach roślinnych;"
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Dane fitosocjologiczne
+";2024-04-12T10:08:51.627933+00:00;2024-04-12;4;API;xml;;331;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56303;Usługa przeglądania (WMS) danych Banku Danych o Lasach dot. obwodów łowieckich;"
+	Obwody łowieckie
+";2024-04-12T09:59:43.683497+00:00;2024-04-12;0;Plik;;;325;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56309;Usługa przeglądania (WMTS) danych Banku Danych o Lasach o drzewostanach;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Opisy wydzieleń PGL LP
+	Opisy wydzieleń poza PGL LP wg PUL
+	Wydzielenia leśne niezalesione PGL LP
+	Wydzielenia leśne niezalesione poza PGL LP wg PUL
+	Drzewostany w KO i KDO PGL LP
+	Drzewostany w KO i KDO poza PGL LP wg PUL
+	Drzewostany PGL LP
+	Drzewostany poza PGL LP wg PUL
+";2024-04-12T10:07:50.269111+00:00;2024-04-12;4;API;xml;;432;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56308;Usługa przeglądania (WMTS) danych Banku Danych o Lasach wg form własności;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Wydzielenia PGL LP
+	Wydzielenia poza PGL LP wg kategorii własności
+";2024-04-12T10:06:45.045333+00:00;2024-04-12;4;API;xml;;387;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/25305;Usługa przeglądania (WMS) danych Banku Danych o Lasach;"Portal Banku Danych o Lasach
+
+oferuje usługę przeglądania danych geometrycznych przy pomocy serwisów WMS (Web Map Serwice). Rozwiązanie to umożliwia wyświetlenie udostępnionych danych w aplikacjach GIS typu desktop oraz w geoportalach:
+- Usługa OGC - RDLP,
+- Usługa OGC - Nadleśnictwa,
+- Usługa OGC - Oddziały PGL LP,
+- Usługa OGC - Oddziały poza PGL LP wg PUL,
+- Usługa OGC - Wydzielenia PGL LP,
+- Usługa OGC - Wydzielenia poza PGL LP wg PUL.
+
+Adres usługi WMS:
+
+https://mapserver.bdl.lasy.gov.pl/ArcGIS/services/WMS_zakazy_wstepu_do_lasu/MapServer/WMSServer";2020-07-28T11:23:02.787176+00:00;2020-07-28;3;Strona internetowa;html;;1881;0;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/691;SWDL - Standard wymiany danych o lasach;"Standard Wymiany Danych o Lasach (SWDL) jest to specyfikacja określająca strukturę wymiany danych o lasach pomiędzy bazami numerycznymi. Pozwala na reprezentację atrybutów przestrzennych i opisowych lasów (obiektów leśnych) w postaci pliku danych. Umożliwia przekazanie opisu modelu danych użytego do transferu oraz informacji o utworzeniu i przeznaczeniu danych zawartych w pliku transferu.
+
+Dokumentacja SWDL w formacie PDF - Opis ogólny
+
+https://www.buligl.pl/swdl/2.0/doc/pdf/Dokumentacja%20SWDL%202.0%20-%20opis%20ogolny.pdf
+
+Dokumentacja SWDL w formacie PDF - Załącznik techniczny
+
+https://www.buligl.pl/swdl/2.0/doc/pdf/Dokumentacja%20SWDL%202.0%20-%20zalacznik%20techniczny.pdf
+
+Dokumentacja w formacie HTML
+
+https://www.buligl.pl/swdl/2.0/doc/html/
+
+Schema
+
+https://www.buligl.pl/swdl/2.0/schema/";2017-09-15T09:05:36.894311+00:00;2017-09-15;1;Plik;pdf;701.4KiB;1952;511;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;https://api.dane.gov.pl/resources/691,swdl-standard-wymiany-danych-o-lasach/file;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56307;Usługa przeglądania (WMTS) danych Banku Danych o Lasach - mapa podstawowa;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Wydzielenia PGL LP
+	Wydzielenia poza PGL LP wg PUL
+";2024-04-12T10:05:12.029359+00:00;2024-04-12;4;API;xml;;602;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56304;Usługa przeglądania (WMS) danych Banku Danych o Lasach o drzewostanach;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Opisy wydzieleń PGL LP
+	Opisy wydzieleń poza PGL LP wg PUL
+	Wydzielenia leśne niezalesione PGL LP
+	Wydzielenia leśne niezalesione poza PGL LP wg PUL
+	Drzewostany w KO i KDO PGL LP
+	Drzewostany w KO i KDO poza PGL LP wg PUL
+	Drzewostany PGL LP
+	Drzewostany poza PGL LP wg PUL
+";2024-04-12T10:01:05.020450+00:00;2024-04-12;0;Plik;;;368;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56302;Usługa przeglądania (WMS) danych Banku Danych o Lasach zagrożenia pożarowego w lasach;"
+	Strefy zagrożenia pożarowego
+";2024-04-12T09:58:39.014789+00:00;2024-04-12;0;Plik;;;323;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/25304;Usługa przeglądania (WMS) danych Banku Danych o Lasach wg kategorii własności;"Portal Banku Danych o Lasach
+
+oferuje usługę przeglądania danych geometrycznych przy pomocy serwisów WMS (Web Map Serwice). Rozwiązanie to umożliwia wyświetlenie udostępnionych danych w aplikacjach GIS typu desktop oraz w geoportalach:
+- Usługa OGC - RDLP,
+- Usługa OGC - Nadleśnictwa,
+- Usługa OGC - Oddziały PGL LP,
+- Usługa OGC - Oddziały poza PGL LP wg PUL,
+- Usługa OGC - Wydzielenia PGL LP,
+- Usługa OGC - Wydzielenia poza PGL LP wg kategorii własności.
+
+Adres usługi WMS:
+
+https://mapserver.bdl.lasy.gov.pl/ArcGIS/services/WMS_BDL_kat_wlasnosci/MapServer/WMSServer";2020-07-28T11:20:49.039079+00:00;2020-07-28;3;Strona internetowa;html;;1508;0;NIE;NIE;NIE;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;nie sprecyzowano;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56305;Usługa przeglądania (WMS) danych Banku Danych o Lasach o zbiorowiskach roślinnych;"
+	RDLP
+	Nadleśnictwa
+	Leśnictwa
+	Oddziały PGL LP
+	Oddziały poza PGL LP wg PUL
+	Dane fitosocjologiczne
+";2024-04-12T10:02:14.355109+00:00;2024-04-12;0;Plik;;;349;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56313;Usługa przeglądania (WMTS) danych Banku Danych o Lasach dot. obwodów łowieckich;"
+	Obwody łowieckie
+";2024-04-12T10:11:49.341899+00:00;2024-04-12;4;API;xml;;306;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
+https://dane.gov.pl/pl/dataset/629,bank-danych-o-lasach;Bank Danych o Lasach;Bank Danych o Lasach, którego głównym celem jest dostarczanie informacji o gospodarce leśnej, stanie lasu oraz jego zmianach. Informacje te powiązane są z danymi z zakresu ochrony przyrody i stanu środowiska przyrodniczego. Potencjalnymi beneficjentami Banku Danych o Lasach są różne szczeble organizacji i zarządzania w leśnictwie, ochrona środowiska, nauka jak i społeczeństwo. Bank dostarcza informacji na potrzeby statystyki publicznej, krajowej jak międzynarodowej, a także planowania przestrzennego.;XML, lasy, HTML, PDF;Środowisko;Rocznie;2017-08-28T08:18:35.993142+00:00;2024-04-12T10:18:49.012306+00:00;18907;528;21;;CC BY 4.0;;TAK;nie sprecyzowano;NIE;NIE;Polska;;https://dane.gov.pl/pl/institution/104,dyrekcja-generalna-lasow-panstwowych;Administracja rządowa;Dyrekcja Generalna Lasów Państwowych;DGLP;104;000115772;brak;;http://www.lasy.gov.pl/;2017-08-23T10:19:36.017495+00:00;2022-07-21T17:16:43.136850+00:00;3;24;02-124;Warszawa;ul.;Grójecka;127;;sekretariat@lasy.gov.pl;0048225898100;https://dane.gov.pl/pl/dataset/629/resource/56317;Usługa przeglądania (WFS) danych Banku Danych o Lasach - dane turystyczne;"
+	Infrastruktura turystyczna
+	Ścieżki dydaktyczne
+	Szlaki turystyczne
+	Program ""Zanocuj w lesie""
+";2024-04-12T10:18:49.012306+00:00;2024-04-12;0;Plik;;;477;0;NIE;NIE;NIE;TAK;nie sprecyzowano;NIE;NIE;NIE;Polska;;;
